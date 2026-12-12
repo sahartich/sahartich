@@ -1,13 +1,12 @@
-- 👋 Hi, I’m @sahartich (first name is Sahar).
-- An avid 23-year-old autodidact and history student (with a minor in statistics) from Israel.
-- I'm a data enthusiast with the insatiable curiosity & desire to learn new things and problem-solve. 
-- 👀 Currently looking to break into the exciting field of data science.
-- I enjoy, among other things, to read books, play video-games and chess, swim, and discover new music.
-- Known for having a soft spot for cute animals and clean data.
-- 🌱 Currently expanding my knowledge of machine learning and statistics.
-- 📫 Feel free to reach out!
+### Hey, I'm Sahar Tichover
 
-<!---
-sahartich/sahartich is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**AI Ops Engineer @ Artlist** — *translated: Internal FDE (Forward Deployed Engineer) & AI Platform Engineer · Ex-DevOps.*
+
+I build and operate the infrastructure AI runs on, and embed directly with the teams using it so it actually ships and gets adopted.
+
+**Focus areas:**
+- **Internal AI Platform:** Agent orchestration, model routing & governance, memory and authorization boundaries, FinOps, and evaluation pipelines
+- **Internal FDE & Enablement:** Partnering with non-engineering divisions to ship production agents, custom integrations, and self-service CI/CD workflows
+- **Cloud & Infra Foundations:** Kubernetes at scale, declarative GitOps, CI/CD architecture, and cost-efficient observability
+
+**Elsewhere:** [sahartichover.com](https://sahartichover.com) · [LinkedIn](https://www.linkedin.com/in/sahartich) · [hello@sahartichover.com](mailto:hello@sahartichover.com)
