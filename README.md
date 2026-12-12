@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.png" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.png" />
-  <img alt="Sahar Tichover — AI Ops Engineer @ Artlist · Internal FDE & AI Platform Engineer · Ex-DevOps" src="./assets/hero-light.png" width="100%" />
+  <img alt="Sahar Tichover — AI Ops Engineer at Artlist · Internal FDE & AI Platform Engineer · Ex-DevOps" src="./assets/hero-light.png" width="100%" />
 </picture>
 
 <p>
